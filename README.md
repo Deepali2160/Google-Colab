@@ -1,48 +1,26 @@
-# Google AI Internship – Learning Projects & Models
+# Google AI Internship Learning Repository
 
-## Overview
+This repository contains the code, machine learning models, Google Colab notebooks, and practical implementations that I developed and explored during my Google AI Internship learning journey. It serves as a collection of hands-on projects, experiments, and AI/ML concepts that helped strengthen my understanding of Artificial Intelligence, Machine Learning, Deep Learning, Computer Vision, and model development workflows.
 
-This repository contains the code, notebooks, machine learning models, and experiments that I developed, explored, and understood during my Google AI Internship learning journey.
+## Technologies Used
+- Python
+- Google Colab
+- TensorFlow
+- Machine Learning
+- Deep Learning
+- Computer Vision
+- Data Analysis
 
-The purpose of this repository is to document my hands-on experience with Artificial Intelligence, Machine Learning, Deep Learning, and related technologies through practical implementations and experiments.
+## Repository Contents
+- Google Colab Notebooks
+- Machine Learning Models
+- Deep Learning Implementations
+- Training and Testing Scripts
+- Experiment Results
+- Project Source Code
 
-## Contents
-
-* Google Colab Notebooks
-* Machine Learning Projects
-* Deep Learning Models
-* Python Implementations
-* Training and Testing Scripts
-* Pre-trained Model Files
-* Experiment Results and Outputs
-
-## Skills and Technologies
-
-* Python
-* Machine Learning
-* Deep Learning
-* TensorFlow
-* Computer Vision
-* Data Preprocessing
-* Model Training and Evaluation
-* Google Colab
-
-## Learning Outcomes
-
-Through these projects and experiments, I gained practical experience in:
-
-* Building and training AI models
-* Data preprocessing and feature engineering
-* Model evaluation techniques
-* Deep learning workflows
-* Working with Google Colab environments
-* Implementing real-world AI solutions
-
-## Disclaimer
-
-This repository is intended for educational and learning purposes. The projects, notebooks, and models included here represent my practical work and understanding gained during the Google AI Internship.
+## Purpose
+The primary objective of this repository is to document my learning, experimentation, and practical implementation of AI and Machine Learning concepts through real-world projects and model development.
 
 ## Author
-
 Deepali Mundra
-
